@@ -4,4 +4,5 @@ echo __pycache__/
 echo *.pyc
 echo .env
 echo cache/
-)
+echo downloads/
+)downloads/
